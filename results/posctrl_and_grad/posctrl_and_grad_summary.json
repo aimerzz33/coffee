@@ -1,0 +1,399 @@
+{
+  "protocol": "Action B: Validation Positive Control (alpha/query scaling) + Direct Backward Gradient Norm Audit",
+  "test_evaluated": false,
+  "evaluated_at": "2026-11-26T15:43:23.371083+08:00",
+  "part1_val_positive_control_s42_paired": [
+    {
+      "setting": "orig_1x",
+      "q_mul": 1.0,
+      "effective_alpha": 0.001002080156467855,
+      "logit_rms_matched": 0.0009255323650153434,
+      "attn_diff_rms": 0.00015296445053536445,
+      "p3_text_diff_rel_rms": 7.814288217697058e-08,
+      "p3_branch_total_rel_rms": 0.00025478213744874016,
+      "matched_AP50_95_pct": 76.9387102945981,
+      "contra_AP50_95_pct": 76.9387043024643,
+      "delta_AP50_95_contra_minus_matched_pp": -5.9921337891566395e-06,
+      "matched_AP75_pct": 83.59019647434414,
+      "contra_AP75_pct": 83.59021938491455,
+      "gt_status_changed_count": 0,
+      "max_abs_delta_iou": 6.528741792632964e-06,
+      "mean_norm_center_shift": 1.813663526588607e-07
+    },
+    {
+      "setting": "alpha_0.01_q1",
+      "q_mul": 1.0,
+      "effective_alpha": 0.01,
+      "logit_rms_matched": 0.0009255323650153434,
+      "attn_diff_rms": 0.00015296445053536445,
+      "p3_text_diff_rel_rms": 7.120074135804796e-07,
+      "p3_branch_total_rel_rms": 0.002542532546362222,
+      "matched_AP50_95_pct": 76.94883627392295,
+      "contra_AP50_95_pct": 76.94883866272671,
+      "delta_AP50_95_contra_minus_matched_pp": 2.3888037659069994e-06,
+      "matched_AP75_pct": 83.58940485818606,
+      "contra_AP75_pct": 83.58944194715129,
+      "gt_status_changed_count": 0,
+      "max_abs_delta_iou": 8.672197766901313e-06,
+      "mean_norm_center_shift": 2.0904410566626374e-07
+    },
+    {
+      "setting": "alpha_0.05_q1",
+      "q_mul": 1.0,
+      "effective_alpha": 0.05,
+      "logit_rms_matched": 0.0009255323650153434,
+      "attn_diff_rms": 0.00015296445053536445,
+      "p3_text_diff_rel_rms": 3.5555166910964345e-06,
+      "p3_branch_total_rel_rms": 0.012712662887472958,
+      "matched_AP50_95_pct": 76.9812114821477,
+      "contra_AP50_95_pct": 76.98121133406775,
+      "delta_AP50_95_contra_minus_matched_pp": -1.4807995940557817e-07,
+      "matched_AP75_pct": 83.62375981977804,
+      "contra_AP75_pct": 83.62375901083597,
+      "gt_status_changed_count": 0,
+      "max_abs_delta_iou": 9.868503071830403e-06,
+      "mean_norm_center_shift": 3.871574595361848e-07
+    },
+    {
+      "setting": "alpha_0.20_q1",
+      "q_mul": 1.0,
+      "effective_alpha": 0.2,
+      "logit_rms_matched": 0.0009255323650153434,
+      "attn_diff_rms": 0.00015296445053536445,
+      "p3_text_diff_rel_rms": 1.4221394828929955e-05,
+      "p3_branch_total_rel_rms": 0.05085065184438318,
+      "matched_AP50_95_pct": 76.82908353755496,
+      "contra_AP50_95_pct": 76.82932914722073,
+      "delta_AP50_95_contra_minus_matched_pp": 0.0002456096657610374,
+      "matched_AP75_pct": 83.45305237840094,
+      "contra_AP75_pct": 83.45304969124695,
+      "gt_status_changed_count": 0,
+      "max_abs_delta_iou": 1.0846866541625033e-05,
+      "mean_norm_center_shift": 7.522667826409541e-07
+    },
+    {
+      "setting": "alpha_0.05_q20",
+      "q_mul": 20.0,
+      "effective_alpha": 0.05,
+      "logit_rms_matched": 0.018510647684983585,
+      "attn_diff_rms": 0.003050801546677299,
+      "p3_text_diff_rel_rms": 6.381535337529368e-05,
+      "p3_branch_total_rel_rms": 0.012713697062098135,
+      "matched_AP50_95_pct": 76.98115594596746,
+      "contra_AP50_95_pct": 76.98130334670803,
+      "delta_AP50_95_contra_minus_matched_pp": 0.00014740074056884822,
+      "matched_AP75_pct": 83.62378843875074,
+      "contra_AP75_pct": 83.62385977220332,
+      "gt_status_changed_count": 0,
+      "max_abs_delta_iou": 5.654346144778888e-05,
+      "mean_norm_center_shift": 2.5209054361606827e-06
+    },
+    {
+      "setting": "alpha_0.20_q100",
+      "q_mul": 100.0,
+      "effective_alpha": 0.2,
+      "logit_rms_matched": 0.09255323688621106,
+      "attn_diff_rms": 0.014609660102945307,
+      "p3_text_diff_rel_rms": 0.001156600039958279,
+      "p3_branch_total_rel_rms": 0.05089294851262337,
+      "matched_AP50_95_pct": 76.8329719515189,
+      "contra_AP50_95_pct": 76.83461104816728,
+      "delta_AP50_95_contra_minus_matched_pp": 0.001639096648375915,
+      "matched_AP75_pct": 83.45472112427133,
+      "contra_AP75_pct": 83.45790286495878,
+      "gt_status_changed_count": 0,
+      "max_abs_delta_iou": 0.0009932962467404938,
+      "mean_norm_center_shift": 4.8015462880546074e-05
+    },
+    {
+      "setting": "alpha_0.50_q500",
+      "q_mul": 500.0,
+      "effective_alpha": 0.5,
+      "logit_rms_matched": 0.4627661834592405,
+      "attn_diff_rms": 0.05840263353741687,
+      "p3_text_diff_rel_rms": 0.009541133071152846,
+      "p3_branch_total_rel_rms": 0.12768172127606167,
+      "matched_AP50_95_pct": 75.4875972836507,
+      "contra_AP50_95_pct": 75.58837108010377,
+      "delta_AP50_95_contra_minus_matched_pp": 0.10077379645306861,
+      "matched_AP75_pct": 82.45361791550135,
+      "contra_AP75_pct": 82.50112405590254,
+      "gt_status_changed_count": 3,
+      "max_abs_delta_iou": 0.8187634344066889,
+      "mean_norm_center_shift": 0.0011531891742252239
+    }
+  ],
+  "part2_direct_backward_grad_norms": {
+    "seed42": {
+      "fresh_init": {
+        "n_batches": 5,
+        "rcma_params": {
+          "rcma.query.weight": {
+            "grad_l2_mean": 5.877219351191343e-08,
+            "grad_rms_mean": 3.246735547079993e-10
+          },
+          "rcma.query.bias": {
+            "grad_l2_mean": 6.204132318998745e-08,
+            "grad_rms_mean": 7.755165398748431e-09
+          },
+          "rcma.key.weight": {
+            "grad_l2_mean": 7.696166051118781e-08,
+            "grad_rms_mean": 6.012629727436547e-10
+          },
+          "rcma.value_pw.weight": {
+            "grad_l2_mean": 5.6615675566717984e-05,
+            "grad_rms_mean": 4.4230996536498425e-07
+          },
+          "rcma.value_fuse.weight": {
+            "grad_l2_mean": 0.00013574434560723603,
+            "grad_rms_mean": 1.4997772723290837e-06
+          },
+          "rcma.delta.weight": {
+            "grad_l2_mean": 0.00010452375863678753,
+            "grad_rms_mean": 8.165918643499026e-07
+          },
+          "rcma.alpha_logit": {
+            "grad_l2_mean": 2.9944522793812212e-06,
+            "grad_rms_mean": 2.9944522793812212e-06
+          }
+        },
+        "module_mean_grad_rms": {
+          "backbone": 0.030110104486280913,
+          "encoder_non_rcma": 0.0009186028462793243,
+          "decoder": 0.029515755236356418,
+          "rcma_all": 2.2668469972701478e-06
+        },
+        "ratios_vs_decoder_rms": {
+          "rcma_query_over_decoder": 1.1000008372073718e-08,
+          "rcma_key_over_decoder": 2.037091607275023e-08,
+          "rcma_alpha_logit_over_decoder": 0.00010145267350952841
+        }
+      },
+      "best_100ep": {
+        "n_batches": 5,
+        "rcma_params": {
+          "rcma.query.weight": {
+            "grad_l2_mean": 3.2234016089205396e-06,
+            "grad_rms_mean": 1.780694613984224e-08
+          },
+          "rcma.query.bias": {
+            "grad_l2_mean": 3.3902649192896208e-06,
+            "grad_rms_mean": 4.237831149112026e-07
+          },
+          "rcma.key.weight": {
+            "grad_l2_mean": 3.220405187676079e-06,
+            "grad_rms_mean": 2.5159415528719366e-08
+          },
+          "rcma.value_pw.weight": {
+            "grad_l2_mean": 0.0019434994785115123,
+            "grad_rms_mean": 1.518358967587119e-05
+          },
+          "rcma.value_fuse.weight": {
+            "grad_l2_mean": 0.0044902344699949024,
+            "grad_rms_mean": 4.961055092280731e-05
+          },
+          "rcma.delta.weight": {
+            "grad_l2_mean": 0.00435219150967896,
+            "grad_rms_mean": 3.400149616936687e-05
+          },
+          "rcma.alpha_logit": {
+            "grad_l2_mean": 0.0007234978747874266,
+            "grad_rms_mean": 0.0007234978747874266
+          }
+        },
+        "module_mean_grad_rms": {
+          "backbone": 0.16762704468271167,
+          "encoder_non_rcma": 0.010615401084721757,
+          "decoder": 0.06910081737068507,
+          "rcma_all": 0.00011674657871210396
+        },
+        "ratios_vs_decoder_rms": {
+          "rcma_query_over_decoder": 2.576951592962857e-07,
+          "rcma_key_over_decoder": 3.6409722035202505e-07,
+          "rcma_alpha_logit_over_decoder": 0.010470178245595674
+        }
+      }
+    },
+    "seed43": {
+      "fresh_init": {
+        "n_batches": 5,
+        "rcma_params": {
+          "rcma.query.weight": {
+            "grad_l2_mean": 5.37641781761522e-08,
+            "grad_rms_mean": 2.9700792381071037e-10
+          },
+          "rcma.query.bias": {
+            "grad_l2_mean": 5.672508578413726e-08,
+            "grad_rms_mean": 7.090635723017158e-09
+          },
+          "rcma.key.weight": {
+            "grad_l2_mean": 4.102177797449258e-08,
+            "grad_rms_mean": 3.204826404257233e-10
+          },
+          "rcma.value_pw.weight": {
+            "grad_l2_mean": 5.5673217138974e-05,
+            "grad_rms_mean": 4.3494700889823435e-07
+          },
+          "rcma.value_fuse.weight": {
+            "grad_l2_mean": 0.00015650384593755007,
+            "grad_rms_mean": 1.7291395352003746e-06
+          },
+          "rcma.delta.weight": {
+            "grad_l2_mean": 0.0001268093881662935,
+            "grad_rms_mean": 9.906983223118004e-07
+          },
+          "rcma.alpha_logit": {
+            "grad_l2_mean": 1.920552931551356e-05,
+            "grad_rms_mean": 1.920552931551356e-05
+          }
+        },
+        "module_mean_grad_rms": {
+          "backbone": 0.028228766621086938,
+          "encoder_non_rcma": 0.0009697392958084682,
+          "decoder": 0.029551838948389454,
+          "rcma_all": 3.3566093023906785e-06
+        },
+        "ratios_vs_decoder_rms": {
+          "rcma_query_over_decoder": 1.0050404116285867e-08,
+          "rcma_key_over_decoder": 1.0844761335679561e-08,
+          "rcma_alpha_logit_over_decoder": 0.000649892866195396
+        }
+      },
+      "best_100ep": {
+        "n_batches": 5,
+        "rcma_params": {
+          "rcma.query.weight": {
+            "grad_l2_mean": 2.7884036626346642e-06,
+            "grad_rms_mean": 1.5403899844557144e-08
+          },
+          "rcma.query.bias": {
+            "grad_l2_mean": 2.9218287636467723e-06,
+            "grad_rms_mean": 3.6522859545584654e-07
+          },
+          "rcma.key.weight": {
+            "grad_l2_mean": 2.266219144075876e-06,
+            "grad_rms_mean": 1.770483706309278e-08
+          },
+          "rcma.value_pw.weight": {
+            "grad_l2_mean": 0.001951976167038083,
+            "grad_rms_mean": 1.5249813804985024e-05
+          },
+          "rcma.value_fuse.weight": {
+            "grad_l2_mean": 0.004751509986817837,
+            "grad_rms_mean": 5.2497264550765974e-05
+          },
+          "rcma.delta.weight": {
+            "grad_l2_mean": 0.004816391598433256,
+            "grad_rms_mean": 3.762805936275981e-05
+          },
+          "rcma.alpha_logit": {
+            "grad_l2_mean": 0.00036313731980044397,
+            "grad_rms_mean": 0.00036313731980044397
+          }
+        },
+        "module_mean_grad_rms": {
+          "backbone": 0.1750190780327691,
+          "encoder_non_rcma": 0.010975669673087014,
+          "decoder": 0.07229310284810649,
+          "rcma_all": 9.299556795817164e-05
+        },
+        "ratios_vs_decoder_rms": {
+          "rcma_query_over_decoder": 2.1307564951143338e-07,
+          "rcma_key_over_decoder": 2.4490354356890784e-07,
+          "rcma_alpha_logit_over_decoder": 0.005023125381178121
+        }
+      }
+    },
+    "seed44": {
+      "fresh_init": {
+        "n_batches": 5,
+        "rcma_params": {
+          "rcma.query.weight": {
+            "grad_l2_mean": 6.517438109199247e-08,
+            "grad_rms_mean": 3.6004098591391197e-10
+          },
+          "rcma.query.bias": {
+            "grad_l2_mean": 6.874800249079271e-08,
+            "grad_rms_mean": 8.593500311349089e-09
+          },
+          "rcma.key.weight": {
+            "grad_l2_mean": 6.094499340747462e-08,
+            "grad_rms_mean": 4.761327554447802e-10
+          },
+          "rcma.value_pw.weight": {
+            "grad_l2_mean": 5.2163098007440564e-05,
+            "grad_rms_mean": 4.075242031831294e-07
+          },
+          "rcma.value_fuse.weight": {
+            "grad_l2_mean": 0.00013996507332194596,
+            "grad_rms_mean": 1.5464102261830703e-06
+          },
+          "rcma.delta.weight": {
+            "grad_l2_mean": 0.00010568298312136903,
+            "grad_rms_mean": 8.256483056356956e-07
+          },
+          "rcma.alpha_logit": {
+            "grad_l2_mean": 1.9139162395731547e-05,
+            "grad_rms_mean": 1.9139162395731547e-05
+          }
+        },
+        "module_mean_grad_rms": {
+          "backbone": 0.02804156284164988,
+          "encoder_non_rcma": 0.0008854625115961776,
+          "decoder": 0.02727562873262876,
+          "rcma_all": 3.3014883002681918e-06
+        },
+        "ratios_vs_decoder_rms": {
+          "rcma_query_over_decoder": 1.3200098499772038e-08,
+          "rcma_key_over_decoder": 1.7456343907306575e-08,
+          "rcma_alpha_logit_over_decoder": 0.0007016946367522639
+        }
+      },
+      "best_100ep": {
+        "n_batches": 5,
+        "rcma_params": {
+          "rcma.query.weight": {
+            "grad_l2_mean": 2.9189992346800865e-06,
+            "grad_rms_mean": 1.612534479278338e-08
+          },
+          "rcma.query.bias": {
+            "grad_l2_mean": 3.069329704885604e-06,
+            "grad_rms_mean": 3.836662131107005e-07
+          },
+          "rcma.key.weight": {
+            "grad_l2_mean": 3.028491119039245e-06,
+            "grad_rms_mean": 2.3660086867494102e-08
+          },
+          "rcma.value_pw.weight": {
+            "grad_l2_mean": 0.0020030102459713817,
+            "grad_rms_mean": 1.564851754665142e-05
+          },
+          "rcma.value_fuse.weight": {
+            "grad_l2_mean": 0.004652564646676183,
+            "grad_rms_mean": 5.14040635607671e-05
+          },
+          "rcma.delta.weight": {
+            "grad_l2_mean": 0.004954376351088285,
+            "grad_rms_mean": 3.870606524287723e-05
+          },
+          "rcma.alpha_logit": {
+            "grad_l2_mean": 0.0007614287023898214,
+            "grad_rms_mean": 0.0007614287023898214
+          }
+        },
+        "module_mean_grad_rms": {
+          "backbone": 0.26614935740988355,
+          "encoder_non_rcma": 0.011783405881400071,
+          "decoder": 0.06610216920504798,
+          "rcma_all": 0.00011469797918137997
+        },
+        "ratios_vs_decoder_rms": {
+          "rcma_query_over_decoder": 2.4394577343994254e-07,
+          "rcma_key_over_decoder": 3.5793207926506694e-07,
+          "rcma_alpha_logit_over_decoder": 0.011518966949902665
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 173.56
+}
