@@ -1,8 +1,8 @@
-# Do Image-Generated Symptom Descriptions Improve Coffee Leaf Damage Detection?
+# Do Captions from Vision-Language Models Improve Coffee Leaf Damage Detection?
 
 Audited code snapshot, leakage-repaired dataset split manifest, standalone held-out test evaluation suite, and verified numerical summaries accompanying the manuscript:
 
-> **Do Image-Generated Symptom Descriptions Improve Coffee Leaf Damage Detection? Paired Training, Inference-Time Attribution, and Geometric Error Diagnosis with DEIM**  
+> **Do Captions from Vision-Language Models Improve Coffee Leaf Damage Detection? Controlled Training, Inference-Time Attribution, and Localization Diagnostics**  
 > *Manuscript prepared for Smart Agricultural Technology (Elsevier)*
 
 ![Graphical Abstract](figures_en/Graphical_Abstract.png)
